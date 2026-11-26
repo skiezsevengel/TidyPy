@@ -1,2 +1,2 @@
-# Tidyup
-Tidy Up is a data cleaning library
+# TidyPY
+TidyPY is a data cleaning library
