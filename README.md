@@ -1,2 +1,2 @@
-# TidyPY
-TidyPY is a data cleaning library
+# TidyPy
+TidyPy is a data cleaning library
